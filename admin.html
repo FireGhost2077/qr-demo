@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ro-MD">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#667eea">
+  <title>Statisticile demonstrației — phishing prin QR</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body data-page="admin">
+  <main class="shell admin-shell">
+    <nav class="top-nav" aria-label="Navigare pentru echipă"><a href="index.html">← Pentru echipa standului</a><a href="booth.html">Ecranul standului ↗</a></nav>
+    <header class="admin-header"><span class="eyebrow light-eyebrow">Phishing prin QR · Chișinău</span><h1>Statisticile demonstrației</h1><p>Trei indicatori ai simulării educative</p></header>
+    <section class="stats-grid" aria-label="Statistici locale">
+      <article class="card stat-card"><span class="stat-tag">Varianta A</span><strong class="stat-number" id="phish-visits" aria-live="polite">0</strong><h2>Vizite pe pagina<br>cu formularul</h2></article>
+      <article class="card stat-card"><span class="stat-tag">Varianta B</span><strong class="stat-number" id="decoy-visits" aria-live="polite">0</strong><h2>Vizite pe pagina<br>cu meniul cafenelei</h2></article>
+      <article class="card stat-card"><span class="stat-tag">Acțiune</span><strong class="stat-number" id="phish-submits" aria-live="polite">0</strong><h2>Trimiteri ale<br>formularului demo</h2></article>
+    </section>
+    <section class="card stats-info" aria-labelledby="storage-title">
+      <h2 id="storage-title">Statisticile acestui browser</h2>
+      <p>Contoarele se păstrează în localStorage, în acest browser, pentru adresa curentă a site-ului. Scanările de pe telefoanele vizitatorilor nu se adună aici. Reîncărcarea formularului sau a meniului se numără ca o nouă vizită.</p>
+      <p class="storage-warning" data-storage-warning role="status" hidden>Stocarea locală este indisponibilă. Browserul nu permite citirea sau resetarea contoarelor.</p>
+      <div class="reset-row"><button class="button button-danger" id="reset-stats" type="button">Resetează statisticile</button><span class="reset-status" id="reset-status" role="status" aria-live="polite"></span></div>
+    </section>
+    <noscript><p class="warning">Activează JavaScript pentru citirea și resetarea statisticilor. Acum sunt afișate valorile inițiale.</p></noscript>
+    <footer class="footer-note">Acesta este un stand educativ. Statisticile păstrează doar contoare numerice.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ro-MD">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#667eea">
+  <title>Te așteaptă o reducere de 50%! — cafenea demonstrativă</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body data-page="phish">
+  <main class="shell compact-shell">
+    <section class="card cafe-card" aria-labelledby="page-title">
+      <div class="cafe-emoji" aria-hidden="true">☕</div>
+      <span class="eyebrow">Pauză de cafea · Chișinău</span>
+      <h1 id="page-title">Te așteaptă o reducere de 50%!</h1>
+      <p class="lead">Intră în cont ca să primești cuponul pe email</p>
+      <!-- Câmpurile nu au atributul name: valorile nu ajung în URL nici fără JavaScript. -->
+      <form id="coupon-form" action="success.html" method="get" autocomplete="off" aria-describedby="demo-warning">
+        <div class="field">
+          <label for="demo-identity">Email sau număr de telefon</label>
+          <input id="demo-identity" type="text" placeholder="Email sau telefon inventat" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="254" aria-describedby="demo-contact-hint" required>
+          <p class="field-hint" id="demo-contact-hint">Pentru test: email inventat sau +373 6XX XX XXX.</p>
+        </div>
+        <div class="field">
+          <label for="demo-password">Parolă</label>
+          <input id="demo-password" type="password" placeholder="Inventează o parolă pentru test" autocomplete="new-password" maxlength="256" required>
+        </div>
+        <button class="button button-primary full-width" id="coupon-submit" type="submit" disabled>Primește reducerea <span aria-hidden="true">→</span></button>
+      </form>
+      <noscript><p class="warning">Activează JavaScript pentru demonstrație. Formularul este dezactivat.</p></noscript>
+      <aside class="warning" id="demo-warning"><span aria-hidden="true">⚠</span><p>Aceasta este o simulare educativă de phishing. Datele nu sunt trimise nicăieri. Folosește date inventate. Nu introduce parole reale.</p></aside>
+      <p class="storage-warning" data-storage-warning role="status" hidden>Browserul a blocat stocarea locală. Demonstrația funcționează, dar statisticile pot fi indisponibile.</p>
+    </section>
+    <footer class="footer-note">Cafenea fictivă · Chișinău · Simulare educativă</footer>
+  </main>
+</body>
+</html>
